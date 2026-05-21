@@ -82,22 +82,40 @@ function Hero() {
         </p>
 
         {/* Download buttons */}
-        <div id="download" className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+        <div id="download" className="flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-5">
           <a
-            href="#"
-            aria-label="Download on the App Store"
-            className="flex h-14 w-48 items-center justify-center gap-3 rounded-2xl border border-[#252545] bg-[#13132a] text-sm font-semibold text-[#f0f0f5] transition-all hover:border-[#e8a020]/50 hover:bg-[#1a1a35]"
+            href="https://apps.apple.com/us/app/gaokey/id6762841510"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Download GaoKey on the App Store"
+            className="inline-block transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e8a020] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d1a] rounded-[8px]"
           >
-            <AppleIcon />
-            App Store
+            <Image
+              src="/store-badges/app-store-badge.svg"
+              alt="Download on the App Store"
+              width={180}
+              height={60}
+              className="h-[60px] w-auto"
+              unoptimized
+              priority
+            />
           </a>
           <a
-            href="#"
-            aria-label="Get it on Google Play"
-            className="flex h-14 w-48 items-center justify-center gap-3 rounded-2xl border border-[#252545] bg-[#13132a] text-sm font-semibold text-[#f0f0f5] transition-all hover:border-[#e8a020]/50 hover:bg-[#1a1a35]"
+            href="https://play.google.com/store/apps/details?id=global.gao.key"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Get GaoKey on Google Play"
+            className="inline-block transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e8a020] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d1a] rounded-[8px]"
           >
-            <GooglePlayIcon />
-            Google Play
+            <Image
+              src="/store-badges/google-play-badge.svg"
+              alt="Get it on Google Play"
+              width={203}
+              height={60}
+              className="h-[60px] w-auto"
+              unoptimized
+              priority
+            />
           </a>
         </div>
 
@@ -220,22 +238,6 @@ function Footer() {
 }
 
 /* ── Icons ───────────────────────────────────────────────────────────────── */
-function AppleIcon() {
-  return (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98l-.09.06c-.22.14-2.18 1.27-2.16 3.8.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.37 2.78M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
-    </svg>
-  );
-}
-
-function GooglePlayIcon() {
-  return (
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M3.18 23.76a2 2 0 0 1-.66-.54 2.1 2.1 0 0 1-.52-1.4V2.18A2.1 2.1 0 0 1 2.52.78a2 2 0 0 1 .66-.54l11.11 11.76zm2.33-22.01 13.5 7.35-3.08 3.26zm13.5 14.77-13.5 7.35L15.94 12zM2 1.41a1.82 1.82 0 0 0-.12.77v19.64a1.82 1.82 0 0 0 .12.77L14.1 12z" />
-    </svg>
-  );
-}
-
 function ShieldCheck() {
   return (
     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#e8a020" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
