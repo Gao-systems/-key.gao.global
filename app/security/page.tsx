@@ -222,7 +222,11 @@ function Footer() {
       <div className="mx-auto flex max-w-4xl flex-col items-center justify-between gap-3 text-sm text-[#5a5a70] sm:flex-row">
         <div className="flex items-center gap-2">
           <Image src="/gaokey-logo.svg" alt="Gaokey" width={20} height={20} className="rounded" />
-          <span>© 2026 Toii Social LLC. All rights reserved.</span>
+          <span>
+            © 2026 Toii Social LLC. All rights reserved.<br />
+            GAO™ is a trademark of CryptoB Holdings Inc.<br />
+            GAO products and services are published under authorization by Toii Social LLC and Toii Labs LLC, wholly owned subsidiaries of CryptoB Holdings Inc.
+          </span>
         </div>
         <div className="flex flex-wrap justify-center gap-5">
           <Link href="/privacy/" className="hover:text-[#f0f0f5]">Privacy Policy</Link>
